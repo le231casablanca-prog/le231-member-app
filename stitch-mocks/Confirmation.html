@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Booking Confirmation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0da6f2",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen font-display">
+<div class="max-w-md mx-auto min-h-screen flex flex-col bg-background-light dark:bg-background-dark shadow-2xl overflow-hidden">
+<!-- Header -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 sticky top-0 z-50 border-b border-slate-200 dark:border-slate-800 justify-between">
+<div class="flex size-10 shrink-0 items-center overflow-hidden rounded-full">
+<img class="h-full w-full object-cover" data-alt="LE 231 Brand Logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYf11zll7YwZwyCuzYJ0h6K4_LLH-POYowLF0fEXLLZqWh_wpdzBYSxMyVVDe6P8eIcugHJR_aAKFp3tqvavGx0vc52BMc9lcVLnscLwVu0FnYsEKo6w69kNXCy2VYuvDQrtDbfLbmDo--sfP2his08EC0kDuhryAnI9kkGl7JJWwIObKmXdf7gXBO4hMYV661mwCW3jEBDNHbLoLuBYO5dOtfWfsZszTjtBhUKOn4p-hFzxrMK-uDOMHBO5NZfOZ5vqdlii1ncMuN"/>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 ml-3">LE 231</h2>
+<div class="flex items-center gap-2">
+<button class="flex size-10 items-center justify-center rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-slate-100 hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</header>
+<!-- Coach Profile -->
+<div class="px-6 py-4">
+<div class="flex items-center gap-5 p-5 rounded-2xl bg-slate-100 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-800">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-xl size-20 border-2 border-primary" data-alt="Professional male athletic coach portrait" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDPqewKkj0lIBbpdHPWH7HTX4Mh80c_uxvMX5rdvrmkD1iDG0Lt5YFROYlB_yFo__vi8HIZQ1fFP3Tofrch-d0oDmesY-KMzQCa6s_e7-KX1ZA-gnn0lNei9Rkmw5AYJx_JzSCFQwfR_ADfQkEGuuUyHPrQVCfLuEGCJ-OFL48-ROFJLACetJwWmqMZvSS4sLizKbGpm11AImfonZmNiQTDe60kl4JgmQQsgcVKIg-7L7uEWe5LTldRuZiQD8oYAEG1BVVDM1VQL_aJ");'></div>
+<div class="absolute -bottom-1 -right-1 bg-primary text-white text-[10px] font-bold px-1.5 py-0.5 rounded-full uppercase">Pro</div>
+</div>
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-slate-100 text-xl font-bold">Coach Alex Rivers</p>
+<p class="text-primary text-sm font-medium">Elite Performance Coach</p>
+<div class="flex items-center gap-1 mt-1 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm text-yellow-500 FILL-1">star</span>
+<span class="text-sm font-semibold text-slate-700 dark:text-slate-300">4.9</span>
+<span class="text-xs">(120 reviews)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Session Details Section -->
+<div class="px-6 pt-6">
+<h3 class="text-slate-900 dark:text-slate-100 text-sm font-bold uppercase tracking-widest mb-4 opacity-70">Session Details</h3>
+<div class="space-y-3">
+<!-- Date & Time -->
+<div class="flex items-center gap-4 bg-slate-100 dark:bg-slate-800/20 p-4 rounded-xl border border-slate-200 dark:border-slate-800/60">
+<div class="flex items-center justify-center rounded-lg bg-primary/10 text-primary shrink-0 size-12">
+<span class="material-symbols-outlined">calendar_today</span>
+</div>
+<div class="flex flex-col flex-1">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-semibold">Date &amp; Time</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Duration: 60 minutes</p>
+</div>
+<div class="text-right">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-medium">Oct 24, 2023</p>
+<p class="text-primary text-sm font-bold">10:00 AM</p>
+</div>
+</div>
+<!-- Session Type -->
+<div class="flex items-center gap-4 bg-slate-100 dark:bg-slate-800/20 p-4 rounded-xl border border-slate-200 dark:border-slate-800/60">
+<div class="flex items-center justify-center rounded-lg bg-primary/10 text-primary shrink-0 size-12">
+<span class="material-symbols-outlined">videocam</span>
+</div>
+<div class="flex flex-col flex-1">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-semibold">Session Type</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Zoom link will be sent</p>
+</div>
+<div class="shrink-0">
+<span class="px-3 py-1 bg-slate-200 dark:bg-slate-700 text-slate-800 dark:text-slate-200 text-xs font-bold rounded-full">Online 1-on-1</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Program Summary -->
+<div class="px-6 pt-8">
+<h3 class="text-slate-900 dark:text-slate-100 text-sm font-bold uppercase tracking-widest mb-4 opacity-70">Program Summary</h3>
+<div class="bg-primary/5 border border-primary/20 p-5 rounded-2xl">
+<div class="flex items-start gap-4">
+<div class="size-10 rounded-full bg-primary flex items-center justify-center text-white shrink-0 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-xl">fitness_center</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-slate-100 font-bold">Strength &amp; Conditioning Alpha</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm mt-1 leading-relaxed">High-intensity training focused on functional movement and core stability. Includes 12 customized sessions and weekly progress tracking.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Success Message (Initially Hidden/Subtle) -->
+<div class="mt-auto px-6 py-4">
+<div class="flex items-center gap-3 text-emerald-500 bg-emerald-500/10 p-3 rounded-lg border border-emerald-500/20 mb-4">
+<span class="material-symbols-outlined text-sm">verified_user</span>
+<span class="text-xs font-medium">Your session is protected by our booking guarantee.</span>
+</div>
+</div>
+<!-- Bottom Actions -->
+<div class="px-6 pb-10">
+<div class="flex items-center justify-between mb-6">
+<div class="flex flex-col">
+<p class="text-slate-500 dark:text-slate-400 text-sm">Total Amount</p>
+<p class="text-slate-900 dark:text-slate-100 text-2xl font-black">$85.00</p>
+</div>
+<div class="flex -space-x-2">
+<div class="size-8 rounded-full border-2 border-background-dark bg-slate-200 dark:bg-slate-700 flex items-center justify-center">
+<span class="material-symbols-outlined text-xs">credit_card</span>
+</div>
+<div class="size-8 rounded-full border-2 border-background-dark bg-primary flex items-center justify-center text-white font-bold text-[10px]">
+                        VISA
+                    </div>
+</div>
+</div>
+<button class="w-full bg-primary hover:bg-primary/90 text-white py-4 rounded-2xl font-bold text-lg transition-all active:scale-[0.98] shadow-xl shadow-primary/20 flex items-center justify-center gap-2">
+                Confirm Booking
+                <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<p class="text-center text-slate-500 dark:text-slate-500 text-[10px] mt-4 uppercase tracking-tighter">By confirming you agree to the Terms of Service</p>
+</div>
+</div>
+</body></html>

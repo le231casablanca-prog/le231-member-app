@@ -1,0 +1,208 @@
+<html class="dark"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0d59f2",
+                        "background-light": "#f5f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header -->
+<header class="flex items-center justify-between px-4 pt-6 pb-2 sticky top-0 bg-background-light dark:bg-background-dark z-10">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">arrow_back_ios</span>
+<h1 class="text-xl font-bold tracking-tight">Séance LE 231</h1>
+</div>
+<button class="bg-primary/10 text-primary p-2 rounded-lg">
+<span class="material-symbols-outlined">calendar_today</span>
+</button>
+</header>
+<!-- Horizontal Day Selector -->
+<div class="flex gap-3 px-4 py-4 overflow-x-auto no-scrollbar">
+<div class="flex flex-col items-center justify-center min-w-[56px] h-20 rounded-xl bg-slate-200 dark:bg-slate-800/50">
+<p class="text-[10px] uppercase font-bold opacity-60">Lun</p>
+<p class="text-lg font-bold">20</p>
+</div>
+<div class="flex flex-col items-center justify-center min-w-[56px] h-20 rounded-xl bg-slate-200 dark:bg-slate-800/50">
+<p class="text-[10px] uppercase font-bold opacity-60">Mar</p>
+<p class="text-lg font-bold">21</p>
+</div>
+<div class="flex flex-col items-center justify-center min-w-[56px] h-20 rounded-xl bg-slate-200 dark:bg-slate-800/50">
+<p class="text-[10px] uppercase font-bold opacity-60">Mer</p>
+<p class="text-lg font-bold">22</p>
+</div>
+<div class="flex flex-col items-center justify-center min-w-[56px] h-20 rounded-xl bg-primary text-white shadow-lg shadow-primary/30">
+<p class="text-[10px] uppercase font-bold opacity-80">Jeu</p>
+<p class="text-lg font-bold">23</p>
+<div class="w-1 h-1 bg-white rounded-full mt-1"></div>
+</div>
+<div class="flex flex-col items-center justify-center min-w-[56px] h-20 rounded-xl bg-slate-200 dark:bg-slate-800/50">
+<p class="text-[10px] uppercase font-bold opacity-60">Ven</p>
+<p class="text-lg font-bold">24</p>
+</div>
+<div class="flex flex-col items-center justify-center min-w-[56px] h-20 rounded-xl bg-slate-200 dark:bg-slate-800/50">
+<p class="text-[10px] uppercase font-bold opacity-60">Sam</p>
+<p class="text-lg font-bold">25</p>
+</div>
+</div>
+<!-- Main Content Area -->
+<main class="flex-1 px-4 pb-24 overflow-y-auto">
+<!-- Featured WOD Card -->
+<div class="relative overflow-hidden rounded-xl bg-slate-900 mb-8 p-5 shadow-2xl">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/20 blur-3xl -mr-10 -mt-10"></div>
+<div class="relative z-10">
+<p class="text-primary text-xs font-bold tracking-widest uppercase mb-1">Programme du jour</p>
+<h2 class="text-2xl font-bold text-white mb-4">WOD CrossFit - Intensité Max</h2>
+<div class="flex items-center gap-3 mb-6">
+<div class="size-10 rounded-full bg-cover bg-center border border-white/10" data-alt="Portrait of professional fitness coach Marc" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAwjiMqTQMO4kfCCGWZef6GZqsm73PTqXaFtE_2oLWOqbwQ2o_eMtv6oMyUD4zTz5fpZmBMnJUIQRqFXGhon9KLcyEgzlhtPPsl6LBN4NFd6z4ffOzOU13AWNB_Bul4KkDMJ6Y_v-nVIYxtO0yMxUJlDZJwJArmHk_rpSusRgwWycTzvpbLwgn9Tb8Zb0TJQOeczTgdm8f9I9e_2RrKKx3eXQkdn1sdG1-MBUIjDI7D8eQDAPFHbKkUtAUxG8O5sGtRCEcXpq6jVCJb')"></div>
+<div>
+<p class="text-white text-sm font-semibold">Marc Lefebvre</p>
+<p class="text-slate-400 text-xs">Coach Expert Performance</p>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 bg-primary hover:bg-primary/90 text-white font-bold py-3 rounded-lg flex items-center justify-center gap-2 transition-colors">
+<span class="material-symbols-outlined text-lg">play_arrow</span>
+                        Démarrer
+                    </button>
+<button class="bg-slate-800 text-white p-3 rounded-lg">
+<span class="material-symbols-outlined text-lg">share</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Exercise List Header -->
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-bold">Exercices (6)</h3>
+<span class="text-sm text-primary font-medium">Voir démo</span>
+</div>
+<!-- Exercise Cards -->
+<div class="space-y-4">
+<!-- Exercise 1 -->
+<div class="bg-white dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700/50 rounded-xl p-4 flex gap-4">
+<div class="size-20 rounded-lg bg-slate-200 dark:bg-slate-700 overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Barbell Back Squat exercise demonstration" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKP1qLI6nO7-bCGT1jKk7Dy7VivJpoTMWN0dFOrV1F6-L4HBk8ZINb2kFPZGLyqis1g3szowBQ2hs_TvWkZMwm8jpu4oBJEV29Edy9WCfFU3KD921pqLKRpk_rvK4jXSU90LVhEZYPzBRPyP8WgEu0xYdxnFXUNndQ_HjB0LAXn2ls3AleYCc1jdwhIOc6blhxciuVpVPW7A2iKFiVB5hMMmObKp6-2adArkpSniiPqoN3es_gMZee8Tz1GPWYkD1cumpLlqN_9cs7"/>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-base mb-2">Barbell Back Squat</h4>
+<div class="flex flex-wrap gap-x-4 gap-y-1">
+<div class="flex items-center gap-1 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm">rebase_edit</span>
+<span class="text-xs font-medium">4 Séries</span>
+</div>
+<div class="flex items-center gap-1 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm">repeat</span>
+<span class="text-xs font-medium">10-12 Reps</span>
+</div>
+<div class="flex items-center gap-1 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm">timer</span>
+<span class="text-xs font-medium">90s Repos</span>
+</div>
+</div>
+</div>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-slate-300 dark:text-slate-600">drag_indicator</span>
+</div>
+</div>
+<!-- Exercise 2 -->
+<div class="bg-white dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700/50 rounded-xl p-4 flex gap-4">
+<div class="size-20 rounded-lg bg-slate-200 dark:bg-slate-700 overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Bench press exercise demonstration" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7oydGuHbqr1pupnILbXSgg2EkFJ0mQlZRBT3JKLaQkxMbzJnE0qUbKMl59Pa1ohZa4m3wIe_TaDgCRo511nKEH3LBijzkpL-F9fFuxulG0A3Jkjkhp0gEiqKZI9sasQCDjyAFqyg15t7FEwqPzK0TOiuymz4CcEHGL-gNHu-AROQcpS06ESxo8Sn6U3tmHJ22LhYSqBSGUfenEhjs6semfb05ZOaB86L9r7aNk1H0dTysH-MRjrKc_KW7IxOKD7UT42wilcozIsbn"/>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-base mb-2">Développé Couché</h4>
+<div class="flex flex-wrap gap-x-4 gap-y-1">
+<div class="flex items-center gap-1 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm">rebase_edit</span>
+<span class="text-xs font-medium">3 Séries</span>
+</div>
+<div class="flex items-center gap-1 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm">repeat</span>
+<span class="text-xs font-medium">8-10 Reps</span>
+</div>
+<div class="flex items-center gap-1 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm">timer</span>
+<span class="text-xs font-medium">120s Repos</span>
+</div>
+</div>
+</div>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-slate-300 dark:text-slate-600">drag_indicator</span>
+</div>
+</div>
+<!-- Exercise 3 -->
+<div class="bg-white dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700/50 rounded-xl p-4 flex gap-4">
+<div class="size-20 rounded-lg bg-slate-200 dark:bg-slate-700 overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Dumbbell row exercise demonstration" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCldnLUWv2mxIQNZ77XSiLdmV0yA5INBUpaCScLtNtwhd86aeB23u_1_NU1JgMhtur3VVPmAteZa_BVqQrFW9hxfchSvAw8G3YvoUUeD_4lJhH9H9Ek1go2wVnrzlYCttQX5Ytu-6vpe9avE7rQh1a2tGZEM-qZ_y7RpLk86klVHpQlRILU98FCS5d7EpJxqMciCw6KXtYMmH3KhwTGm4NrizScNFaJEP6sFI3iQJWUSBmIjIianQleu_JZ-ryyWvUOqfK_5IqHN1EQ"/>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-base mb-2">Tirage Bûcheron</h4>
+<div class="flex flex-wrap gap-x-4 gap-y-1">
+<div class="flex items-center gap-1 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm">rebase_edit</span>
+<span class="text-xs font-medium">4 Séries</span>
+</div>
+<div class="flex items-center gap-1 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm">repeat</span>
+<span class="text-xs font-medium">12 Reps</span>
+</div>
+<div class="flex items-center gap-1 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm">timer</span>
+<span class="text-xs font-medium">60s Repos</span>
+</div>
+</div>
+</div>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-slate-300 dark:text-slate-600">drag_indicator</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-6 pb-6 pt-3 flex justify-between items-center z-20">
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Accueil</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">fitness_center</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Entraînement</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">leaderboard</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Stats</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Profil</span>
+</a>
+</nav>
+</body></html>

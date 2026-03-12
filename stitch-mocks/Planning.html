@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0da6f2",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Fitness Booking Schedule</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 sticky top-0 z-50 border-b border-slate-200 dark:border-slate-800 justify-between">
+<div class="flex size-10 shrink-0 items-center overflow-hidden rounded-full">
+<img class="h-full w-full object-cover" data-alt="LE 231 Brand Logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYf11zll7YwZwyCuzYJ0h6K4_LLH-POYowLF0fEXLLZqWh_wpdzBYSxMyVVDe6P8eIcugHJR_aAKFp3tqvavGx0vc52BMc9lcVLnscLwVu0FnYsEKo6w69kNXCy2VYuvDQrtDbfLbmDo--sfP2his08EC0kDuhryAnI9kkGl7JJWwIObKmXdf7gXBO4hMYV661mwCW3jEBDNHbLoLuBYO5dOtfWfsZszTjtBhUKOn4p-hFzxrMK-uDOMHBO5NZfOZ5vqdlii1ncMuN"/>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 ml-3">LE 231</h2>
+<div class="flex items-center gap-2">
+<button class="flex size-10 items-center justify-center rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-slate-100 hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</header>
+<main class="flex-1 flex flex-col max-w-md mx-auto w-full pb-24">
+<section class="p-4">
+<div class="bg-slate-100 dark:bg-slate-900/50 rounded-xl p-4 border border-slate-200 dark:border-slate-800">
+<div class="flex items-center justify-between mb-4">
+<button class="p-1 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">chevron_left</span>
+</button>
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold">October 2023</p>
+<button class="p-1 hover:bg-slate-200 dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">chevron_right</span>
+</button>
+</div>
+<div class="grid grid-cols-7 mb-2">
+<p class="text-slate-500 dark:text-slate-400 text-xs font-bold text-center">S</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-bold text-center">M</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-bold text-center">T</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-bold text-center">W</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-bold text-center">T</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-bold text-center">F</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-bold text-center">S</p>
+</div>
+<div class="grid grid-cols-7 gap-1">
+<div class="h-10"></div><div class="h-10"></div><div class="h-10"></div><div class="h-10"></div>
+<button class="h-10 w-full flex items-center justify-center rounded-lg text-sm font-medium hover:bg-slate-200 dark:hover:bg-slate-800">1</button>
+<button class="h-10 w-full flex items-center justify-center rounded-lg text-sm font-medium hover:bg-slate-200 dark:hover:bg-slate-800">2</button>
+<button class="h-10 w-full flex items-center justify-center rounded-lg text-sm font-medium hover:bg-slate-200 dark:hover:bg-slate-800">3</button>
+<button class="h-10 w-full flex items-center justify-center rounded-lg text-sm font-medium hover:bg-slate-200 dark:hover:bg-slate-800">4</button>
+<button class="h-10 w-full flex items-center justify-center rounded-lg text-sm font-bold bg-primary text-white shadow-lg shadow-primary/30">5</button>
+<button class="h-10 w-full flex items-center justify-center rounded-lg text-sm font-medium hover:bg-slate-200 dark:hover:bg-slate-800">6</button>
+<button class="h-10 w-full flex items-center justify-center rounded-lg text-sm font-medium hover:bg-slate-200 dark:hover:bg-slate-800">7</button>
+<button class="h-10 w-full flex items-center justify-center rounded-lg text-sm font-medium hover:bg-slate-200 dark:hover:bg-slate-800">8</button>
+<button class="h-10 w-full flex items-center justify-center rounded-lg text-sm font-medium hover:bg-slate-200 dark:hover:bg-slate-800">9</button>
+<button class="h-10 w-full flex items-center justify-center rounded-lg text-sm font-medium hover:bg-slate-200 dark:hover:bg-slate-800">10</button>
+<button class="h-10 w-full flex items-center justify-center rounded-lg text-sm font-medium hover:bg-slate-200 dark:hover:bg-slate-800">11</button>
+<button class="h-10 w-full flex items-center justify-center rounded-lg text-sm font-medium hover:bg-slate-200 dark:hover:bg-slate-800">12</button>
+</div>
+</div>
+</section>
+<section class="px-4 py-2 flex gap-3 overflow-x-auto no-scrollbar">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary px-4 shadow-sm">
+<p class="text-white text-sm font-semibold">All Sessions</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-100 dark:bg-slate-900 px-4 border border-slate-200 dark:border-slate-800">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-medium">Individual Coaching</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-100 dark:bg-slate-900 px-4 border border-slate-200 dark:border-slate-800">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-medium">Small Group</p>
+</button>
+</section>
+<section class="px-4 mt-6">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">Available Slots</h3>
+<span class="text-primary text-sm font-medium">5 sessions found</span>
+</div>
+<div class="space-y-4">
+<div class="bg-slate-100 dark:bg-slate-900/50 rounded-xl p-4 border border-slate-200 dark:border-slate-800 flex items-center gap-4 hover:border-primary/50 transition-colors cursor-pointer group">
+<div class="flex-shrink-0 relative">
+<img class="size-14 rounded-full object-cover" data-alt="Professional fitness coach smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQ5obteKbePCJ_fFtclnZQGskEfyD6dEUYLIqnF3LwJS73CySqzkOd5kmx5zGqIjjB-pVZXEoaO4OYwCo1hbos8v6yvKmld96Kb78mTc-trNBn9h2Je-2rqeCW80cZZGGnYNVy2oHY4JpmuY8s5fXb6DiBdekiksYP8FSIxuUSImcNqZh3UkFp3osTzmgqqWTLVHZpGnNRjHCZus-ApFFCISollTY_bv7HTzJAfeMm5aAdJF_eoYaZxsqSYLBO295WrMcdKerb5Bv2"/>
+<div class="absolute -bottom-1 -right-1 bg-green-500 size-4 rounded-full border-2 border-slate-900"></div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="text-slate-900 dark:text-slate-100 font-bold">Coach Marcus</h4>
+<p class="text-slate-500 dark:text-slate-400 text-xs">High Intensity Training</p>
+</div>
+<span class="bg-primary/10 text-primary text-[10px] uppercase font-bold px-2 py-0.5 rounded-full border border-primary/20">Individual</span>
+</div>
+<div class="flex items-center gap-3 mt-2">
+<div class="flex items-center gap-1 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span class="text-xs font-medium">08:00 AM - 09:00 AM</span>
+</div>
+</div>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-white p-2 rounded-lg transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+<div class="bg-slate-100 dark:bg-slate-900/50 rounded-xl p-4 border border-slate-200 dark:border-slate-800 flex items-center gap-4 hover:border-primary/50 transition-colors cursor-pointer group">
+<div class="flex-shrink-0 relative">
+<img class="size-14 rounded-full object-cover" data-alt="Female yoga instructor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA44QZ2PV2y8w0zHo0zZxvk91xN_Woz5DZldkzaGVSI-1WlTPxtQS4O3XaJhs1_dc7SyRQgtv55L-Zd8t6hw5at-KtIGwAFir8aT_tKH8GCdbJvt9sTE0A3kR-czea6KcY7pokDk8dtnzxjYrpuoeUg2wnPZzzs5MkZ7487mC8dx_FpIxaoyHzkWoE2G_dnBH-DNOUdjD5WwJx8txIGTOAx5HtqZJvJFApty4BfB37uB8t3mNvN3KjznnEkV_8ak7Ui7Q_6W-Ow6hik"/>
+<div class="absolute -bottom-1 -right-1 bg-green-500 size-4 rounded-full border-2 border-slate-900"></div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="text-slate-900 dark:text-slate-100 font-bold">Elena Vance</h4>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Small Group Training</p>
+</div>
+<span class="bg-slate-200 dark:bg-slate-800 text-slate-500 dark:text-slate-300 text-[10px] uppercase font-bold px-2 py-0.5 rounded-full border border-slate-300 dark:border-slate-700">Group (Max 5)</span>
+</div>
+<div class="flex items-center gap-3 mt-2">
+<div class="flex items-center gap-1 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span class="text-xs font-medium">10:30 AM - 11:30 AM</span>
+</div>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-sm">groups</span>
+<span class="text-xs font-medium">2 slots left</span>
+</div>
+</div>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-white p-2 rounded-lg transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+<div class="bg-slate-100 dark:bg-slate-900/50 rounded-xl p-4 border border-slate-200 dark:border-slate-800 flex items-center gap-4 hover:border-primary/50 transition-colors cursor-pointer group opacity-90">
+<div class="flex-shrink-0 relative">
+<img class="size-14 rounded-full object-cover" data-alt="Strength and conditioning coach" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRrYIecTZUACfx_5FuOUDuaQIPIMwBfc9-bZZqW32A22gKQTlnz76yH6K6TI6pI7DYIKIlgBGXPq4T9GRqvwjaY9pMQ_4gYHfMD73tbpldtyWOwdxtVf1t1olbrybi20kvTTQn5mBJ2YQXJ8ahyJlhs4eXwLgvhLvkvrIkhrNdXsfSaZQLjxOzLpb7lu9_JGcQNKZqrSwFKB6rwvXU1jMy34wqzjnPtd7as59hpahmG03aUHNP-JhtSfI0FPVP77FYzGn-W434cmGE"/>
+<div class="absolute -bottom-1 -right-1 bg-green-500 size-4 rounded-full border-2 border-slate-900"></div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="text-slate-900 dark:text-slate-100 font-bold">David Chen</h4>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Powerlifting Workshop</p>
+</div>
+<span class="bg-primary/10 text-primary text-[10px] uppercase font-bold px-2 py-0.5 rounded-full border border-primary/20">Individual</span>
+</div>
+<div class="flex items-center gap-3 mt-2">
+<div class="flex items-center gap-1 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span class="text-xs font-medium">01:00 PM - 02:00 PM</span>
+</div>
+</div>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-white p-2 rounded-lg transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+<div class="bg-slate-100 dark:bg-slate-900/50 rounded-xl p-4 border border-slate-200 dark:border-slate-800 flex items-center gap-4 hover:border-primary/50 transition-colors cursor-pointer group">
+<div class="flex-shrink-0 relative">
+<img class="size-14 rounded-full object-cover" data-alt="Professional athlete profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-dgQ9f9gFchFbJK3KcxfDtqMit50CmkjNG7xFiZ56anYn8dZHC0b8ZY9nBSPp3qR2B2roc_n-mDJLWH7dShWDUfpyaM1wA4kjfTwSTT9k-oyrTs0JOmulYaJGgBX4DMousDbO-ngC_317Fam_xv_Gx50YyHMFNuVQWNwTFpnK2_HNnGyuOGMAQkF_pE3Xtoy-PK6dYPmrZzZ_KNT0ZjX__kzq-yHTP8ttsV0el3oNzs1i030syloMm6LQ8PbwXCZRM7wJQzRBVloV"/>
+<div class="absolute -bottom-1 -right-1 bg-green-500 size-4 rounded-full border-2 border-slate-900"></div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="text-slate-900 dark:text-slate-100 font-bold">Sarah Jenkins</h4>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Mobility &amp; Yoga</p>
+</div>
+<span class="bg-slate-200 dark:bg-slate-800 text-slate-500 dark:text-slate-300 text-[10px] uppercase font-bold px-2 py-0.5 rounded-full border border-slate-300 dark:border-slate-700">Group (Max 12)</span>
+</div>
+<div class="flex items-center gap-3 mt-2">
+<div class="flex items-center gap-1 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span class="text-xs font-medium">04:30 PM - 05:30 PM</span>
+</div>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-sm">groups</span>
+<span class="text-xs font-medium">8 slots left</span>
+</div>
+</div>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-white p-2 rounded-lg transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 pb-safe z-20">
+<div class="flex max-w-md mx-auto h-20 items-center justify-around px-4">
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined font-variation-fill">calendar_month</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Schedule</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">fitness_center</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Workouts</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Profile</span>
+</a>
+</div>
+</nav>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .font-variation-fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        @supports (padding: env(safe-area-inset-bottom)) {
+            .pb-safe {
+                padding-bottom: env(safe-area-inset-bottom);
+            }
+        }
+    </style>
+</body></html>
